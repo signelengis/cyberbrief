@@ -2,7 +2,7 @@
   "breach": [
     {
       "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
-      "age": 0,
+      "age": 1,
       "sources": [
         {
           "label": "BleepingComputer",
@@ -16,7 +16,7 @@
     },
     {
       "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
-      "age": 2,
+      "age": 3,
       "sources": [
         {
           "label": "BleepingComputer",
@@ -30,7 +30,7 @@
     },
     {
       "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
-      "age": 2,
+      "age": 3,
       "sources": [
         {
           "label": "BleepingComputer",
@@ -44,7 +44,7 @@
     },
     {
       "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that\u2019s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations...",
-      "age": 3,
+      "age": 4,
       "sources": [
         {
           "label": "The Hacker News",
@@ -58,7 +58,7 @@
     },
     {
       "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study...",
-      "age": 4,
+      "age": 5,
       "sources": [
         {
           "label": "Krebs on Security",
@@ -72,7 +72,7 @@
     },
     {
       "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion...",
-      "age": 5,
+      "age": 6,
       "sources": [
         {
           "label": "The Hacker News",
@@ -83,26 +83,36 @@
       "org": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
       "severity": "Critical",
       "records": "See source"
-    },
-    {
-      "summary": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek.",
-      "age": 8,
-      "sources": [
-        {
-          "label": "SecurityWeek",
-          "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
-        }
-      ],
-      "date": "Dec 04, 2026",
-      "org": "Acquia Data Breach Puts Customer Credentials at Risk",
-      "severity": "High",
-      "records": "See source"
     }
   ],
   "cve": [
     {
-      "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
       "age": 0,
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
+        },
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
+        },
+        {
+          "label": "SecurityWeek",
+          "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
+        }
+      ],
+      "date": "Dec 08, 2026",
+      "cve_id": "CVE-2026-139934",
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "product": "Microsoft",
+      "vendor": "BleepingComputer",
+      "severity": "High"
+    },
+    {
+      "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+      "age": 1,
       "sources": [
         {
           "label": "BleepingComputer",
@@ -117,28 +127,8 @@
       "severity": "High"
     },
     {
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-      "age": 0,
-      "sources": [
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
-        },
-        {
-          "label": "SecurityWeek",
-          "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
-        }
-      ],
-      "date": "Dec 07, 2026",
-      "cve_id": "CVE-2026-139934",
-      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-      "product": "Microsoft",
-      "vendor": "BleepingComputer",
-      "severity": "Critical"
-    },
-    {
       "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
-      "age": 0,
+      "age": 1,
       "sources": [
         {
           "label": "BleepingComputer",
@@ -154,7 +144,7 @@
     },
     {
       "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction...",
-      "age": 0,
+      "age": 1,
       "sources": [
         {
           "label": "The Hacker News",
@@ -170,7 +160,7 @@
     },
     {
       "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a...",
-      "age": 0,
+      "age": 1,
       "sources": [
         {
           "label": "The Hacker News",
@@ -186,7 +176,7 @@
     },
     {
       "summary": "The flaw allows an unauthenticated attacker to read a recipient\u2019s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek.",
-      "age": 0,
+      "age": 1,
       "sources": [
         {
           "label": "SecurityWeek",
@@ -202,7 +192,7 @@
     },
     {
       "summary": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
-      "age": 0,
+      "age": 1,
       "sources": [
         {
           "label": "Dark Reading",
@@ -218,7 +208,7 @@
     },
     {
       "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) -...",
-      "age": 6,
+      "age": 7,
       "sources": [
         {
           "label": "The Hacker News",
@@ -234,7 +224,7 @@
     },
     {
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch...",
-      "age": 6,
+      "age": 7,
       "sources": [
         {
           "label": "The Hacker News",
@@ -247,36 +237,90 @@
       "product": "Microsoft",
       "vendor": "The Hacker News",
       "severity": "Critical"
-    },
-    {
-      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
-      "age": 8,
-      "sources": [
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
-        },
-        {
-          "label": "SecurityWeek",
-          "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
-        },
-        {
-          "label": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
-        }
-      ],
-      "date": "Dec 04, 2026",
-      "cve_id": "CVE-2026-136858",
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "product": "",
-      "vendor": "BleepingComputer",
-      "severity": "Critical"
     }
   ],
   "threat": [
     {
-      "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
+      "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
       "age": 0,
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+        }
+      ],
+      "date": "Dec 08, 2026",
+      "actor": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "severity": "High"
+    },
+    {
+      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place...",
+      "age": 0,
+      "sources": [
+        {
+          "label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+        }
+      ],
+      "date": "Dec 08, 2026",
+      "actor": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "severity": "High"
+    },
+    {
+      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app...",
+      "age": 0,
+      "sources": [
+        {
+          "label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+        }
+      ],
+      "date": "Dec 08, 2026",
+      "actor": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "severity": "High"
+    },
+    {
+      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack...",
+      "age": 0,
+      "sources": [
+        {
+          "label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+        }
+      ],
+      "date": "Dec 08, 2026",
+      "actor": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "severity": "High"
+    },
+    {
+      "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing...",
+      "age": 0,
+      "sources": [
+        {
+          "label": "Krebs on Security",
+          "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/"
+        }
+      ],
+      "date": "Dec 08, 2026",
+      "actor": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+      "severity": "High"
+    },
+    {
+      "summary": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown say the action is...",
+      "age": 0,
+      "sources": [
+        {
+          "label": "Krebs on Security",
+          "url": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/"
+        }
+      ],
+      "date": "Dec 08, 2026",
+      "actor": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
+      "severity": "High"
+    },
+    {
+      "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
+      "age": 1,
       "sources": [
         {
           "label": "BleepingComputer",
@@ -289,7 +333,7 @@
     },
     {
       "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for years by an...",
-      "age": 0,
+      "age": 1,
       "sources": [
         {
           "label": "The Hacker News",
@@ -302,7 +346,7 @@
     },
     {
       "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the...",
-      "age": 0,
+      "age": 1,
       "sources": [
         {
           "label": "The Hacker News",
@@ -315,7 +359,7 @@
     },
     {
       "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
-      "age": 0,
+      "age": 1,
       "sources": [
         {
           "label": "Dark Reading",
@@ -328,7 +372,7 @@
     },
     {
       "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
-      "age": 0,
+      "age": 1,
       "sources": [
         {
           "label": "Dark Reading",
@@ -341,7 +385,7 @@
     },
     {
       "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-      "age": 1,
+      "age": 2,
       "sources": [
         {
           "label": "BleepingComputer",
@@ -351,90 +395,116 @@
       "date": "Dec 07, 2026",
       "actor": "Mixpanel discloses new security breach impacting customers",
       "severity": "High"
-    },
-    {
-      "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
-      "age": 1,
-      "sources": [
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
-        }
-      ],
-      "date": "Dec 07, 2026",
-      "actor": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "severity": "High"
-    },
-    {
-      "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
-      "age": 1,
-      "sources": [
-        {
-          "label": "Dark Reading",
-          "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs"
-        }
-      ],
-      "date": "Dec 07, 2026",
-      "actor": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
-      "severity": "High"
-    },
-    {
-      "summary": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
-      "age": 1,
-      "sources": [
-        {
-          "label": "Dark Reading",
-          "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell"
-        }
-      ],
-      "date": "Dec 07, 2026",
-      "actor": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
-      "severity": "Critical"
-    },
-    {
-      "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
-      "age": 1,
-      "sources": [
-        {
-          "label": "Dark Reading",
-          "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos"
-        }
-      ],
-      "date": "Dec 07, 2026",
-      "actor": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
-      "severity": "High"
-    },
-    {
-      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-      "age": 2,
-      "sources": [
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
-        }
-      ],
-      "date": "Dec 06, 2026",
-      "actor": "OpenEMR healthcare software bugs exploited for credential theft",
-      "severity": "High"
-    },
-    {
-      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report...",
-      "age": 2,
-      "sources": [
-        {
-          "label": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
-        }
-      ],
-      "date": "Dec 06, 2026",
-      "actor": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "severity": "High"
     }
   ],
   "news": [
     {
-      "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+      "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
       "age": 0,
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
+        }
+      ],
+      "date": "Dec 08, 2026",
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "category": "Incident"
+    },
+    {
+      "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+      "age": 0,
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+        }
+      ],
+      "date": "Dec 08, 2026",
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "category": "Incident"
+    },
+    {
+      "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+      "age": 0,
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+        }
+      ],
+      "date": "Dec 08, 2026",
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "category": "Incident"
+    },
+    {
+      "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+      "age": 0,
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+        }
+      ],
+      "date": "Dec 08, 2026",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "category": "Incident"
+    },
+    {
+      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+      "age": 0,
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
+        }
+      ],
+      "date": "Dec 08, 2026",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "category": "Incident"
+    },
+    {
+      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+      "age": 0,
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+        }
+      ],
+      "date": "Dec 08, 2026",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "category": "Incident"
+    },
+    {
+      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+      "age": 0,
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+        }
+      ],
+      "date": "Dec 08, 2026",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "category": "Incident"
+    },
+    {
+      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers...",
+      "age": 0,
+      "sources": [
+        {
+          "label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
+        }
+      ],
+      "date": "Dec 08, 2026",
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "category": "Research"
+    },
+    {
+      "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+      "age": 1,
       "sources": [
         {
           "label": "BleepingComputer",
@@ -447,7 +517,7 @@
     },
     {
       "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-      "age": 0,
+      "age": 1,
       "sources": [
         {
           "label": "BleepingComputer",
@@ -460,7 +530,7 @@
     },
     {
       "summary": "[...]",
-      "age": 0,
+      "age": 1,
       "sources": [
         {
           "label": "BleepingComputer",
@@ -473,7 +543,7 @@
     },
     {
       "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how...",
-      "age": 0,
+      "age": 1,
       "sources": [
         {
           "label": "The Hacker News",
@@ -483,113 +553,31 @@
       "date": "Dec 07, 2026",
       "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
       "category": "Incident"
-    },
-    {
-      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has...",
-      "age": 0,
-      "sources": [
-        {
-          "label": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
-        }
-      ],
-      "date": "Dec 07, 2026",
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting\u2014And How to Close It",
-      "category": "Incident"
-    },
-    {
-      "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in...",
-      "age": 0,
-      "sources": [
-        {
-          "label": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html"
-        }
-      ],
-      "date": "Dec 07, 2026",
-      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-      "category": "Incident"
-    },
-    {
-      "summary": "The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US. The post Method Security Hits $1.4 Billion Valuation With $140 Million Series B appeared first on SecurityWeek.",
-      "age": 0,
-      "sources": [
-        {
-          "label": "SecurityWeek",
-          "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/"
-        }
-      ],
-      "date": "Dec 07, 2026",
-      "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
-      "category": "Research"
-    },
-    {
-      "summary": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek.",
-      "age": 0,
-      "sources": [
-        {
-          "label": "SecurityWeek",
-          "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/"
-        }
-      ],
-      "date": "Dec 07, 2026",
-      "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
-      "category": "Policy/Legal"
-    },
-    {
-      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the...",
-      "age": 1,
-      "sources": [
-        {
-          "label": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
-        }
-      ],
-      "date": "Dec 07, 2026",
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "category": "Research"
-    },
-    {
-      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page...",
-      "age": 1,
-      "sources": [
-        {
-          "label": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
-        }
-      ],
-      "date": "Dec 07, 2026",
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "category": "Research"
-    },
-    {
-      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit...",
-      "age": 1,
-      "sources": [
-        {
-          "label": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
-        }
-      ],
-      "date": "Dec 07, 2026",
-      "title": "The State of Cybersecurity in the Age of AI",
-      "category": "Incident"
-    },
-    {
-      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on...",
-      "age": 1,
-      "sources": [
-        {
-          "label": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
-        }
-      ],
-      "date": "Dec 07, 2026",
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "category": "Research"
     }
   ],
   "kev": [
+    {
+      "cve_id": "CVE-2026-145693",
+      "product": "Exchange Server",
+      "vendor": "Microsoft",
+      "severity": "Critical",
+      "date_added": "2026-12-07",
+      "due_date": "Dec 10, 2026",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "summary": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
+      "age": 0,
+      "date": "Dec 08, 2026",
+      "sources": [
+        {
+          "label": "CISA KEV Catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "label": "NVD \u00b7 CVE-2026-145693",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+        }
+      ]
+    },
     {
       "cve_id": "CVE-2026-139934",
       "product": "Azure API Management (APIM)",
@@ -600,7 +588,7 @@
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
       "age": 0,
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "sources": [
         {
           "label": "CISA KEV Catalog",
@@ -622,7 +610,7 @@
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
       "age": 0,
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "sources": [
         {
           "label": "CISA KEV Catalog",
@@ -644,7 +632,7 @@
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
       "age": 0,
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "sources": [
         {
           "label": "CISA KEV Catalog",
@@ -666,7 +654,7 @@
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "summary": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
       "age": 0,
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "sources": [
         {
           "label": "CISA KEV Catalog",
@@ -688,7 +676,7 @@
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
       "age": 0,
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "sources": [
         {
           "label": "CISA KEV Catalog",
@@ -710,7 +698,7 @@
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
       "age": 0,
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "sources": [
         {
           "label": "CISA KEV Catalog",
@@ -732,7 +720,7 @@
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
       "age": 0,
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "sources": [
         {
           "label": "CISA KEV Catalog",
@@ -754,7 +742,7 @@
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
       "age": 0,
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "sources": [
         {
           "label": "CISA KEV Catalog",
@@ -776,7 +764,7 @@
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
       "age": 0,
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "sources": [
         {
           "label": "CISA KEV Catalog",
@@ -798,7 +786,7 @@
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "summary": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
       "age": 0,
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "sources": [
         {
           "label": "CISA KEV Catalog",
@@ -820,7 +808,7 @@
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "summary": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
       "age": 0,
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "sources": [
         {
           "label": "CISA KEV Catalog",
@@ -831,34 +819,12 @@
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469"
         }
       ]
-    },
-    {
-      "cve_id": "CVE-2025-41450",
-      "product": "AK-SM 800A Series",
-      "vendor": "Danfoss",
-      "severity": "Critical",
-      "date_added": "2026-11-25",
-      "due_date": "Dec 09, 2026",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "summary": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names.",
-      "age": 0,
-      "date": "Dec 07, 2026",
-      "sources": [
-        {
-          "label": "CISA KEV Catalog",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "label": "NVD \u00b7 CVE-2025-41450",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-41450"
-        }
-      ]
     }
   ],
   "patch": [
     {
       "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful...",
-      "age": 0,
+      "age": 1,
       "sources": [
         {
           "label": "The Hacker News",
@@ -874,7 +840,7 @@
   "ransomware": [
     {
       "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek.",
-      "age": 0,
+      "age": 1,
       "sources": [
         {
           "label": "SecurityWeek",
@@ -886,21 +852,6 @@
       "victim": "",
       "sector": "",
       "severity": "High"
-    },
-    {
-      "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek.",
-      "age": 8,
-      "sources": [
-        {
-          "label": "SecurityWeek",
-          "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"
-        }
-      ],
-      "date": "Dec 04, 2026",
-      "group": "UK Advances Targeted Ransomware Payment Ban",
-      "victim": "",
-      "sector": "",
-      "severity": "Critical"
     }
   ],
   "sector": [
@@ -910,7 +861,7 @@
       "sector": "HEALTHCARE",
       "severity": "High",
       "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
-      "age": 2,
+      "age": 3,
       "date": "Dec 06, 2026",
       "sources": [
         {
@@ -918,78 +869,22 @@
           "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
         }
       ]
-    },
-    {
-      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-      "org": "SecurityWeek",
-      "sector": "UTILITIES / ICS",
-      "severity": "High",
-      "summary": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek.",
-      "age": 8,
-      "date": "Dec 04, 2026",
-      "sources": [
-        {
-          "label": "SecurityWeek",
-          "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
-        }
-      ]
-    },
-    {
-      "title": "UK Advances Targeted Ransomware Payment Ban",
-      "org": "SecurityWeek",
-      "sector": "GOVERNMENT",
-      "severity": "Critical",
-      "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek.",
-      "age": 8,
-      "date": "Dec 04, 2026",
-      "sources": [
-        {
-          "label": "SecurityWeek",
-          "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"
-        }
-      ]
-    },
-    {
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "org": "The Hacker News",
-      "sector": "GOVERNMENT",
-      "severity": "High",
-      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the...",
-      "age": 1,
-      "date": "Dec 07, 2026",
-      "sources": [
-        {
-          "label": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
-        }
-      ]
     }
   ],
   "awareness": [
     {
-      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
       "topic": "AWARENESS",
       "severity": "High",
-      "summary": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek.",
-      "source": "SecurityWeek",
-      "age": 8,
-      "date": "Dec 04, 2026",
-      "sources": [
-        {
-          "label": "SecurityWeek",
-          "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
-        }
-      ]
-    },
-    {
-      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-      "topic": "AWARENESS",
-      "severity": "Critical",
       "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
       "source": "BleepingComputer",
       "age": 0,
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
+        },
         {
           "label": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
@@ -1001,12 +896,57 @@
       ]
     },
     {
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "topic": "AWARENESS",
+      "severity": "High",
+      "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+      "source": "BleepingComputer",
+      "age": 0,
+      "date": "Dec 08, 2026",
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+        }
+      ]
+    },
+    {
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "topic": "AWARENESS",
+      "severity": "High",
+      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place...",
+      "source": "The Hacker News",
+      "age": 0,
+      "date": "Dec 08, 2026",
+      "sources": [
+        {
+          "label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+        }
+      ]
+    },
+    {
+      "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
+      "topic": "AWARENESS",
+      "severity": "High",
+      "summary": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown say the action is...",
+      "source": "Krebs on Security",
+      "age": 0,
+      "date": "Dec 08, 2026",
+      "sources": [
+        {
+          "label": "Krebs on Security",
+          "url": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/"
+        }
+      ]
+    },
+    {
       "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
       "topic": "AWARENESS",
       "severity": "High",
       "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
       "source": "BleepingComputer",
-      "age": 0,
+      "age": 1,
       "date": "Dec 07, 2026",
       "sources": [
         {
@@ -1016,47 +956,17 @@
       ]
     },
     {
-      "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
       "topic": "AWARENESS",
-      "severity": "High",
-      "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
-      "source": "Dark Reading",
-      "age": 1,
-      "date": "Dec 07, 2026",
-      "sources": [
-        {
-          "label": "Dark Reading",
-          "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs"
-        }
-      ]
-    },
-    {
-      "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
-      "topic": "AWARENESS",
-      "severity": "Critical",
-      "summary": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
-      "source": "Dark Reading",
-      "age": 1,
-      "date": "Dec 07, 2026",
-      "sources": [
-        {
-          "label": "Dark Reading",
-          "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell"
-        }
-      ]
-    },
-    {
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "topic": "AWARENESS",
-      "severity": "High",
-      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+      "severity": "Medium",
+      "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
       "source": "BleepingComputer",
-      "age": 2,
-      "date": "Dec 06, 2026",
+      "age": 0,
+      "date": "Dec 08, 2026",
       "sources": [
         {
           "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+          "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
         }
       ]
     },
@@ -1066,7 +976,7 @@
       "severity": "Medium",
       "summary": "[...]",
       "source": "BleepingComputer",
-      "age": 0,
+      "age": 1,
       "date": "Dec 07, 2026",
       "sources": [
         {
@@ -1074,31 +984,31 @@
           "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
         }
       ]
-    },
-    {
-      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-      "topic": "AWARENESS",
-      "severity": "Medium",
-      "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in...",
-      "source": "The Hacker News",
-      "age": 0,
-      "date": "Dec 07, 2026",
-      "sources": [
-        {
-          "label": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html"
-        }
-      ]
     }
   ],
   "media": [
+    {
+      "title": "Agentic AI Attacks; Exchange 0-Day; Stolen HashiCorp Keys; p7zip Vulnerabilities (Dec 08th, 2026)",
+      "show": "SANS StormCast",
+      "kind": "podcast",
+      "severity": "info",
+      "summary": "Johannes discusses Kevin Tackett's ISC diary on why agentic AI attacks are mostly the same old attacks done faster, the exploited Exchange Server zero-day CVE-2026-145693 in Outlook Web Access, the stolen HashiCorp release keys, and six memory-safety bugs i...",
+      "date": "Dec 08, 2026",
+      "age": 0,
+      "sources": [
+        {
+          "label": "SANS StormCast",
+          "url": "https://isc.sans.edu/podcastdetail/10208"
+        }
+      ]
+    },
     {
       "title": "Keycloak Honeypot; G.SKILL Compromise; Crypto Updates for Chrome and OpenSSH (Dec 07th, 2026)",
       "show": "SANS StormCast",
       "kind": "podcast",
       "severity": "info",
-      "summary": "Johannes reports results from a Java4Shell-vulnerable Keycloak honeypot, a compromise of official G.SKILL software downloads, Chrome's plan to distrust ECDSA P-256 certificate authority keys on March 15, 2027, and OpenSSH's change of default ssh-keygen key ...",
-      "date": "Dec 07, 2026",
+      "summary": "Daily 5 min cyber security news summary. News, patches, vulnerabilities and trends in information and network security. Keycloak Honeypot; G.SKILL Compromise; Crypto Updates for Chrome and OpenSSH (Dec 07th, 2026)",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1108,27 +1018,12 @@
       ]
     },
     {
-      "title": "Cowrie Honeypot Fingerprints; Countering AI with AI; Linux PMTU DoS; vBulletin RCE (Dec 4th, 2026)",
-      "show": "SANS StormCast",
-      "kind": "podcast",
-      "severity": "info",
-      "summary": "Daily 5 min cyber security news summary. News, patches, vulnerabilities and trends in information and network security. Cowrie Honeypot Fingerprints; Countering AI with AI; Linux PMTU DoS; vBulletin RCE (Dec 4th, 2026)",
-      "date": "Dec 07, 2026",
-      "age": 0,
-      "sources": [
-        {
-          "label": "SANS StormCast",
-          "url": "https://isc.sans.edu/podcastdetail/10204"
-        }
-      ]
-    },
-    {
       "title": "Risky Business #862 -- I love the smell of ARTEX in the morning",
       "show": "Risky Business",
       "kind": "podcast",
       "severity": "info",
       "summary": "On this week\u2019s show Patrick Gray and James Wilson are joined by former DARPA official and defence tech startup CEO Perri Adams, to talk through the week\u2019s cybersecurity news, including: Anthropic\u2019s cryptography papers are as disappointing as socks as a Chri...",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1143,7 +1038,7 @@
       "kind": "podcast",
       "severity": "info",
       "summary": "On this week\u2019s show Patrick Gray and James Wilson are joined by the former head of the CIA\u2019s Center for Cyber Intelligence and current GRVTY chief Strategy Officer, Pete Ranks, to talk through the week\u2019s cybersecurity news, including: HD Moore threw two mil...",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1158,7 +1053,7 @@
       "kind": "podcast",
       "severity": "info",
       "summary": "S1REN breaks into some of the most secure places in the U.S., and companies pay her to do it. But sometimes the doors she opens lead to things she wishes she'd never seen.S1REN's Personal Site: SirenSecurity.ioS1REN's Discord Server: discord.gg/BMe2zaNYDhSp...",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1173,7 +1068,7 @@
       "kind": "podcast",
       "severity": "info",
       "summary": "What if you got infected by a friend who wanted to spy on you? This is the story of how BlackShades spread to more than half a million machines, and 97 people got arrested.SponsorsSupport for this show comes from Drata. Drata is the trust management platfor...",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1188,7 +1083,7 @@
       "kind": "podcast",
       "severity": "info",
       "summary": "This is a preview of an exclusive bonus episode recorded for members of Smashing Security PLUS. Learn more about Smashing Security PLUS and how you can get ad-free and early access to all episodes of the Smashing Security podcast, and occasional bonus conte...",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1203,7 +1098,7 @@
       "kind": "podcast",
       "severity": "info",
       "summary": "You wake up from knee surgery, still woozy on painkillers, and your phone starts buzzing. The messages are from your new knee. Well, from the company that made it, and they'd like you to set it up. What exactly did the surgeon put in there?Meanwhile, we loo...",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1218,7 +1113,7 @@
       "kind": "podcast",
       "severity": "info",
       "summary": "Rumors surged this week that AI had cracked RSA-2048, but the real story is even more fascinating: AI has begun reshaping cryptography, not by breaking it, but by possibly helping build stronger algorithms. From a fresh 1Password breach to debates over Clou...",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1233,7 +1128,7 @@
       "kind": "podcast",
       "severity": "info",
       "summary": "AI-powered pen testing frameworks like ARTEX are now fueling real-world cyberattacks at unprecedented speed and scale, making the internet actively hostile for organizations of every size. Steve and Leo both examine the chilling reality of automated, always...",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1248,7 +1143,7 @@
       "kind": "video",
       "severity": "info",
       "summary": "Every journey has a beginning. In the premiere episode of Tales from the NOC, Black Hat NOC leads Bart and Grifter revisit the early days of the Black Hat NOC to share how they first became involved, what it took to build a conference network designed for o...",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1263,7 +1158,7 @@
       "kind": "video",
       "severity": "info",
       "summary": "Experience the highlights from Sector 2026, where cybersecurity professionals gathered to exchange ideas, explore emerging challenges, and engage with the latest developments shaping the industry. From Keynotes and educational sessions to networking opportu...",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1274,17 +1169,32 @@
     }
   ],
   "_meta": {
-    "generated": "2026-12-07T17:47:42Z",
+    "generated": "2026-12-08T05:52:18Z",
     "max_age": 8
   },
   "advisory": [
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "source": "CISA",
+      "agency": "CISA",
+      "severity": "Medium",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This ...",
+      "date": "Dec 08, 2026",
+      "age": 0,
+      "sources": [
+        {
+          "label": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
+        }
+      ]
+    },
     {
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "source": "CISA",
       "agency": "CISA",
       "severity": "Critical",
       "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingID...",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1299,7 +1209,7 @@
       "agency": "CISA",
       "severity": "Medium",
       "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber a...",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1314,7 +1224,7 @@
       "agency": "CISA",
       "severity": "Critical",
       "summary": "Military installations depend on critical infrastructure\u2014including electricity, water, transportation, communications, fuel and other essential services\u2014often owned and operated by private utilities, commercial partners, and local government. This guide, developed by the U.S. ...",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1329,7 +1239,7 @@
       "agency": "CISA",
       "severity": "Medium",
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect a...",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1344,7 +1254,7 @@
       "agency": "CISA",
       "severity": "Medium",
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4|<=3.7....",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1354,27 +1264,12 @@
       ]
     },
     {
-      "title": "WAGO OS Linux",
-      "source": "CISA",
-      "agency": "CISA",
-      "severity": "Medium",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of...",
-      "date": "Dec 07, 2026",
-      "age": 0,
-      "sources": [
-        {
-          "label": "CISA",
-          "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
-        }
-      ]
-    },
-    {
       "title": "A Vulnerability in Microsoft Exchange Server Could Allow for Arbitrary Code Execution",
       "source": "MS-ISAC / SLTT",
       "agency": "MS-ISAC / SLTT",
       "severity": "Medium",
       "summary": "A vulnerability has been discovered in Microsoft Exchange Server that could allow for arbitrary code execution. Microsoft Exchange Server is an enterprise-level email and collaboration platform developed by Microsoft that runs on Windows Server. Successful exploitation of this...",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1389,7 +1284,7 @@
       "agency": "MS-ISAC / SLTT",
       "severity": "Medium",
       "summary": "A vulnerability has been discovered in Microsoft Azure API Management (APIM) Classic tiers, which could allow for privilege escalation. Azure API Management is a Microsoft-managed cloud service that organizations use to publish, secure, monitor, and manage APIs, and it stores ...",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1404,7 +1299,7 @@
       "agency": "MS-ISAC / SLTT",
       "severity": "Medium",
       "summary": "Multiple vulnerabilities have been discovered in Juniper Session Smart Router and Session Smart Conductor, the most severe of which could allow for arbitrary command execution as root. Session Smart Router is Juniper\u2019s software-based SD-WAN router, and Session Smart Conductor ...",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1419,7 +1314,7 @@
       "agency": "MS-ISAC / SLTT",
       "severity": "Medium",
       "summary": "Multiple vulnerabilities have been discovered in VMware products, the most severe of which could allow for arbitrary code execution. Successful exploitation of the most severe of these vulnerabilities could result in arbitrary code execution. Depending on the privileges associ...",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1434,7 +1329,7 @@
       "agency": "MS-ISAC / SLTT",
       "severity": "Medium",
       "summary": "Multiple vulnerabilities have been discovered in Mozilla products, the most severe of which could allow for arbitrary code execution. Mozilla Firefox is a web browser used to access the Internet.Mozilla Firefox ESR is a version of the web browser intended to be deployed in lar...",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
@@ -1449,7 +1344,7 @@
       "agency": "MS-ISAC / SLTT",
       "severity": "Medium",
       "summary": "A vulnerability has been discovered in VMware vCenter, which could allow for authentication bypass. VMware vCenter Server is a centralized management platform used to administer VMware vSphere environments, including ESXi hosts and the virtual machines running on them. Success...",
-      "date": "Dec 07, 2026",
+      "date": "Dec 08, 2026",
       "age": 0,
       "sources": [
         {
